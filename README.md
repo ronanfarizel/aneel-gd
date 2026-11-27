@@ -2,7 +2,7 @@
 
 Painel interativo sobre as **4,7 milhões de usinas de micro e minigeração distribuída** (principalmente painéis solares em casas, comércios e fazendas) conectadas às distribuidoras de energia do Brasil. Ele cruza os dados abertos da ANEEL com a população do IBGE e projeta os próximos 12 meses.
 
-**▶ Painel online: link em breve** · Dados: [ANEEL](https://dadosabertos.aneel.gov.br/dataset/relacao-de-empreendimentos-de-geracao-distribuida) e [IBGE](https://servicodados.ibge.gov.br/api/docs/agregados)
+**[▶ Abrir o painel online](https://gd-brasil.streamlit.app)** · Dados: [ANEEL](https://dadosabertos.aneel.gov.br/dataset/relacao-de-empreendimentos-de-geracao-distribuida) e [IBGE](https://servicodados.ibge.gov.br/api/docs/agregados)
 
 ![Visão geral](docs/prints/01-visao-geral.jpg)
 
